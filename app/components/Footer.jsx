@@ -24,7 +24,7 @@ const Footer = () => {
             <ul>
               <li>What is Worter?</li>
               <li>Use Cases</li>
-              <li>What's New?</li>
+              <li>What&apos;s New?</li>
               <li>Pricing</li>
             </ul>
           </div>
