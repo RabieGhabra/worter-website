@@ -40,36 +40,38 @@ const TestimonialsSlider = () => {
   ];
 
   return (
-    <div className="wrapper">
-      <div className="card-heading text-center">
-        <h2 className='fs-54 fw-500 text-dark'>Voices from Our Valued <span className='linear'>Customers</span></h2>
-      </div>
-      <Slider {...settings}>
-        {cards.map((card, index) => (
-          <div key={index} className="card">
-            <div className="test-container">
-              <div className="test-img">
-                <Image
-                  src={card.image}
-                  alt={card.heading}
-                  width={210}
-                  height={280}
-                  className="card-image"
-                  priority
-                  />
-              </div>
-              <div className="test-content">
-                <h3 className="fs-18 fw-300">{card.heading}</h3>
-                <div className="box-text">
-                  <p className="fs-16 fw-300 mb-1 m-0">{card.text}</p>
-                  <p className='fs-16 fw-600 m-0'>{card.subtext}</p>
+    <section id="testimonials">
+      <div className="wrapper">
+        <div className="card-heading text-center">
+          <h2 className='fs-54 fw-500 text-dark'>Voices from Our Valued <span className='linear'>Customers</span></h2>
+        </div>
+        <Slider {...settings}>
+          {cards.map((card, index) => (
+            <div key={index} className="card">
+              <div className="test-container">
+                <div className="test-img">
+                  <Image
+                    src={card.image}
+                    alt={card.heading}
+                    width={210}
+                    height={280}
+                    className="card-image"
+                    priority
+                    />
                 </div>
-              </div>
-              </div>
-          </div>
-        ))}
-      </Slider>
-    </div>
+                <div className="test-content">
+                  <h3 className="fs-18 fw-300">{card.heading}</h3>
+                  <div className="box-text">
+                    <p className="fs-16 fw-300 mb-1 m-0">{card.text}</p>
+                    <p className='fs-16 fw-600 m-0'>{card.subtext}</p>
+                  </div>
+                </div>
+                </div>
+            </div>
+          ))}
+        </Slider>
+      </div>
+    </section>
   );
 };
 

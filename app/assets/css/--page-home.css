@@ -16,16 +16,17 @@
   padding: 250px 0;
 }
 
-.hero-container .hero-bg-img .hero-heading {
+/* .hero-container .hero-bg-img .hero-heading {
   max-width: 45%;
   width: 100%;
-}
+} */
 
 .hero-container .hero-bg-img .hero-heading p {
   color: #d5d5d5;
   font-size: 1.2rem;
   margin: 20px auto;
   max-width: 600px;
+  text-align: center;
 }
 
 .hero-container .hero-bg-img .hero-heading h3 {
@@ -408,7 +409,6 @@
 .test-container {
   display: flex;
   align-items: center;
-  flex-direction: column;
 }
 
 .test-container .test-content {
@@ -750,6 +750,15 @@
   }
 }
 
+@media (max-width:900px) {
+  .test-container{
+    flex-direction: column;
+  }
+  .test-container .box-text{
+    width: 100%;
+  }
+  
+}
 /* Max-width: 768px */
 @media (max-width: 768px) {
   .faqContainer {

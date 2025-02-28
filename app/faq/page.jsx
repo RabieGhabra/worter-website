@@ -17,23 +17,23 @@ const FAQSection = () => {
   };
 
   return (
-    <div className="faqContainer">
-      <h2 className="heading">Frequently Asked <span className="highlight">Questions</span></h2>
-      <div className="faqList">
-        {faqs.map((faq, index) => (
-          <div key={faq.id} className="faqItem">
-            <button className="faqButton" onClick={() => toggleFAQ(index)}>
-              <div className="faqHeader">
-                <span className="faqNumber linear">{faq.id.toString().padStart(2, '0')}</span>
-                <span className="faqQuestion">{faq.question}</span>
-                <span className="faqToggle">{openIndex === index ? '-' : '+'}</span>
-              </div>
-            </button>
-            {openIndex === index && <div className="faqAnswer">{faq.answer}</div>}
-          </div>
-        ))}
+      <div className="faqContainer">
+        <h2 className="heading">Frequently Asked <span className="highlight">Questions</span></h2>
+        <div className="faqList">
+          {faqs.map((faq, index) => (
+            <div key={faq.id} className="faqItem">
+              <button className="faqButton" onClick={() => toggleFAQ(index)}>
+                <div className="faqHeader">
+                  <span className="faqNumber linear">{faq.id.toString().padStart(2, '0')}</span>
+                  <span className="faqQuestion">{faq.question}</span>
+                  <span className="faqToggle">{openIndex === index ? '-' : '+'}</span>
+                </div>
+              </button>
+              {openIndex === index && <div className="faqAnswer">{faq.answer}</div>}
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
   );
 };
 
