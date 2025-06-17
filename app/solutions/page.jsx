@@ -21,7 +21,7 @@ const Solutions = () =>{
                             <div className="solution-box">
                                 <div className="s-box-content">
                                     <div className="s-box-img">
-                                        <Image src={sIcon1} width={70} height={65} alt="" />
+                                        <Image src={sIcon2} width={70} height={65} alt="" />
                                     </div>
                                     <div className="s-box-heading">
                                         <h4 className="text-light m-0 fs-20">Content Creation</h4>
@@ -37,7 +37,7 @@ const Solutions = () =>{
                             <div className="solution-box">
                                 <div className="s-box-content">
                                     <div className="s-box-img">
-                                        <Image src={sIcon1} width={70} height={65} alt="" />
+                                        <Image src={sIcon4} width={70} height={65} alt="" />
                                     </div>
                                     <div className="s-box-heading">
                                         <h4 className="text-light m-0 fs-20">Content Creation</h4>
@@ -53,7 +53,7 @@ const Solutions = () =>{
                             <div className="solution-box">
                                 <div className="s-box-content">
                                     <div className="s-box-img">
-                                        <Image src={sIcon1} width={70} height={65} alt="" />
+                                        <Image src={sIcon3} width={70} height={65} alt="" />
                                     </div>
                                     <div className="s-box-heading">
                                         <h4 className="text-light m-0 fs-20">Content Creation</h4>
