@@ -4,7 +4,6 @@ import icon2 from '../assets/images/icon-2.png'
 import icon3 from '../assets/images/icon-3.png'
 import icon4 from '../assets/images/icon-4.png'
 import check from '../assets/images/check-mark.png'
-
 const Pricing = () =>{
     return(
         <section id="pricing">

@@ -2,7 +2,6 @@
 import React from 'react'
 import Image from 'next/image'
 import aboutUs from '../assets/images/about-img.png'
-
 const AboutUs = () => {
   return (
     <section id="about-us">
@@ -25,5 +24,4 @@ const AboutUs = () => {
     </section>
   )
 }
-
 export default AboutUs

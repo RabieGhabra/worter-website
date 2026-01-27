@@ -1,9 +1,7 @@
 'use client'
 import { useState } from 'react';
-
 const FAQSection = () => {
   const [openIndex, setOpenIndex] = useState(null);
-
   const faqs = [
     { id: 1, question: 'What is Worter and how does it help with content management?', answer: 'Worter helps you organize, create, and manage your content efficiently through its powerful tools and integrations.' },
     { id: 2, question: 'How can I create and organize content using Worter?', answer: 'You can create and organize content by using Worter\'s intuitive interface and tools like tags, folders, and workflows.' },
@@ -11,11 +9,9 @@ const FAQSection = () => {
     { id: 4, question: 'Can I track the performance of my content with Worter?', answer: 'Absolutely! Worter provides analytics tools to track the performance and reach of your content.' },
     { id: 5, question: 'Is it possible to integrate Worter with other tools or platforms?', answer: 'Yes, Worter supports integrations with popular tools and platforms to streamline your workflow.' },
   ];
-
   const toggleFAQ = (index) => {
     setOpenIndex(openIndex === index ? null : index);
   };
-
   return (
       <div className="faqContainer">
         <h2 className="heading">Frequently Asked <span className="highlight">Questions</span></h2>
@@ -36,5 +32,4 @@ const FAQSection = () => {
       </div>
   );
 };
-
 export default FAQSection;

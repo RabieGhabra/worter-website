@@ -2,16 +2,12 @@
   --font-mono: "Courier New", monospace;
   --border-radius: 8px;
   --max-width: 1200px;
-
   --primary-glow: #ff7a7a;
   --secondary-glow: #a7ff7a;
-
   --callout-rgb: 255, 245, 210;
   --callout-border-rgb: 200, 190, 150;
-
   --card-rgb: 255, 255, 255;
   --card-border-rgb: 200, 200, 200;
-
   --background-start-rgb: 0, 0, 0;
   --background-end-rgb: 0, 0, 50;
 }
@@ -68,7 +64,9 @@ body {
   border-radius: var(--border-radius);
   background: rgba(var(--card-rgb), 0);
   border: 1px solid rgba(var(--card-border-rgb), 0);
-  transition: background 200ms, border 200ms;
+  transition:
+    background 200ms,
+    border 200ms;
 }
 .card span {
   display: inline-block;

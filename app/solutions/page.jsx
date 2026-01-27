@@ -5,7 +5,6 @@ import sIcon2 from '../assets/images/sicon2.png'
 import sIcon3 from '../assets/images/sicon3.png'
 import sIcon4 from '../assets/images/sicon4.png'
 import RightIcon from '../assets/images/white-right.png'
-
 const Solutions = () =>{
     return(
        <section id="solutions">

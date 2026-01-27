@@ -1,35 +1,31 @@
 'use client';
-
 import dynamic from 'next/dynamic';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import Image from 'next/image';
-
 const Slider = dynamic(() => import('react-slick'), { ssr: false });
-
 const TestimonialsSlider = () => {
   const settings = {
     dots: true,
     infinite: true,
     speed: 500,
-    slidesToShow: 2, // Show 3 cards per slide
-    slidesToScroll: 1, // Scroll 1 card at a time
+    slidesToShow: 2, 
+    slidesToScroll: 1, 
     responsive: [
       {
-        breakpoint: 1024, // Adjust for medium screens
+        breakpoint: 1024, 
         settings: {
           slidesToShow: 2,
         },
       },
       {
-        breakpoint: 768, // Adjust for small screens
+        breakpoint: 768, 
         settings: {
           slidesToShow: 1,
         },
       },
     ],
   };
-
   const cards = [
     { image: require('../assets/images/client-img.png'), heading: 'Worter has been a game-changer for our team! Its intuitive interface and powerful features make content management a breeze. ', text: 'David Arthur', subtext: "CEO, AB Solutions" },
     { image: require('../assets/images/client-img.png'), heading: 'Worter has been a game-changer for our team! Its intuitive interface and powerful features make content management a breeze. ', text: 'David Arthur',subtext: "CEO, AB Solutions" },
@@ -38,7 +34,6 @@ const TestimonialsSlider = () => {
     { image: require('../assets/images/client-img.png'), heading: 'Worter has been a game-changer for our team! Its intuitive interface and powerful features make content management a breeze. ', text: 'David Arthur',subtext: "CEO, AB Solutions" },
     { image: require('../assets/images/client-img.png'), heading: 'Worter has been a game-changer for our team! Its intuitive interface and powerful features make content management a breeze. ', text: 'David Arthur',subtext: "CEO, AB Solutions" },
   ];
-
   return (
     <section id="testimonials">
       <div className="wrapper">
@@ -74,5 +69,4 @@ const TestimonialsSlider = () => {
     </section>
   );
 };
-
 export default TestimonialsSlider;

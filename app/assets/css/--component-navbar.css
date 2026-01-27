@@ -1,4 +1,3 @@
-/* Navbar Container Styles */
 .navbar-container {
   border: 0.5px solid rgba(255, 255, 255, 1);
   position: absolute;
@@ -17,7 +16,6 @@
   transition: all 0.3s ease;
   z-index: 15;
 }
-/* Add this CSS for the blurred background */
 .blurred-background {
   position: fixed;
   top: 0;
@@ -28,45 +26,33 @@
   backdrop-filter: blur(10px);
   z-index: 11;
 }
-
-
-/* Logo Styling */
 .navbar-container .logo {
-  max-width: 20%; /* Adjust logo size for larger screens */
+  max-width: 20%;
   width: 100%;
   display: block;
 }
-
 .navbar-container .logo img {
   object-fit: contain;
   width: 100%;
 }
-
-/* Navigation Items Styling */
 .navbar-container .nav-items {
   max-width: 60%;
   width: 100%;
   display: flex;
   gap: 30px;
   justify-content: flex-end;
-  transition: transform 0.5s ease; /* Animation for sliding in */
-  transform: translateX(-2%); /* Hide nav items off-screen */
+  transition: transform 0.5s ease;
+  transform: translateX(-2%);
 }
-
-/* Nav item links */
 .navbar-container .nav-items a {
   text-decoration: none;
   font-size: 18px;
   color: #ffffff;
   transition: color 0.3s ease;
 }
-
-/* Hover effect for nav items */
 .navbar-container .nav-items a:hover {
   color: var(--primary, #00aaff);
 }
-
-/* Close button styling */
 .close-btn {
   display: none;
   position: absolute;
@@ -78,33 +64,25 @@
   color: white;
   cursor: pointer;
 }
-
-/* Hamburger button styling */
 .hamburger-btn {
   background: none;
   border: none;
   font-size: 30px;
   color: #fff;
   cursor: pointer;
-  display: none; /* Initially hidden */
+  display: none;
 }
-
-/* Media Queries */
-
-/* Tablet (1120px and below) */
 @media (max-width: 1120px) {
   .navbar-container .logo {
-    max-width: 20%; /* Adjust logo size */
+    max-width: 20%;
   }
   .navbar-container .nav-items {
-    max-width: 70%; /* Adjust nav items width */
+    max-width: 70%;
   }
   .navbar-container .nav-items a {
-    font-size: 16px; /* Adjust font size */
+    font-size: 16px;
   }
 }
-
-/* Mobile (860px and below) */
 @media (max-width: 860px) {
   .navbar-container {
     flex-direction: column;
@@ -114,13 +92,9 @@
     border: none;
     backdrop-filter: blur(0px);
   }
-
-  /* Hide the logo on small screens */
   .navbar-container .logo {
     display: none;
   }
-
-  /* Show the hamburger button on mobile */
   .hamburger-btn {
     display: block;
   }
@@ -133,42 +107,32 @@
     width: 100%;
     border-radius: 10px;
     position: absolute;
-    top: 60px; /* Below the navbar */
+    top: 60px;
     left: 0%;
     background-color: #121212;
     padding: 39px;
   }
-
-  /* Show nav items when menu is open */
   .navbar-container .nav-items.open {
     display: flex;
     transition: all 0.3s ease;
-    transform: translateX(0); /* Slide in */
+    transform: translateX(0);
   }
-  /* Ensure menu is hidden initially */
   .navbar-container .nav-items {
     display: none;
   }
-
   .navbar-container .nav-items a {
-    font-size: 18px; /* Adjust font size for mobile */
+    font-size: 18px;
     color: white;
   }
 }
-
-/* Mobile (768px and below) */
 @media (max-width: 768px) {
   .navbar-container {
-    display: flex; /* Ensure navbar is visible on mobile */
+    display: flex;
     flex-direction: row;
   }
-
-  /* Ensure menu is hidden initially */
   .navbar-container .nav-items {
     display: none;
   }
-
-  /* Show the menu when it's open */
   .navbar-container .nav-items.open {
     display: flex;
   }

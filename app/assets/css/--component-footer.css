@@ -77,7 +77,6 @@
   font-size: 14px;
   color: var(--footer-bottom-text-color);
 }
-/* Media Queries */
 @media (max-width: 1200px) {
   .footer-logo h2 {
     font-size: 22px;

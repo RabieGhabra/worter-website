@@ -2,7 +2,6 @@ import Image from "next/image"
 import address from '../assets/images/adress-icon.png'
 import phone from '../assets/images/phone-icon.png'
 import mail from '../assets/images/mail-icon.png'
-
 const Contact = () =>{
     return(
         <section id="contact">

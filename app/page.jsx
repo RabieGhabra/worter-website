@@ -8,7 +8,6 @@ import Solutions from "./solutions/page";
 import Testimonals from "./testimonals/page";
 import TestimonialsSlider from "./testimonals/page";
 
-
 export default function Home() {
   return (
     <main>
